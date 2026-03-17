@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loki-runtime"
+version = "0.1.0"
+description = "Shared adapter runtime for Andvari and Kvasir"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "NTNU Pipeline Team" }
+]
+license = { text = "Proprietary" }
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+loki_runtime = ["prompts/shared-test-port/*.md"]
